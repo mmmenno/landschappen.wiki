@@ -16,6 +16,10 @@ Linkjes:
 
 - De [Wellcome Collection](https://wellcomecollection.org/images?query=plant) heeft ook [allerlei apis](https://developers.wellcomecollection.org/) (En IIIF!)
 
+## Beestjes
+
+In [de commons category Iconographia_Zoologica](https://commons.wikimedia.org/wiki/Category:Iconographia_Zoologica) 7000 afbeeldingen van van alles, met wetenschappelijke namen (maar veelal nog niet als structured data).
+
 ## Databronnen
 
 - [Naturalis bronnen](https://docs.biodiversitydata.nl/en/latest/)

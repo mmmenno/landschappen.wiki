@@ -14,5 +14,5 @@ Plantplaatjes, ideetjes:
 
 - [1265 Botanie plaatjes UvA Bijzondere Collecties](https://www.uvaerfgoed.nl/beeldbank/nl/xsearch?metadata=botanie), zijn ook te vinden in een [triply sparql endpoint](https://lod.uba.uva.nl/UB-UVA)
 
-- De [Wellcome Collection](https://wellcomecollection.org/images?query=plant) heeft ook een [allerlei apis](https://developers.wellcomecollection.org/) (En IIIF!)
+- De [Wellcome Collection](https://wellcomecollection.org/images?query=plant) heeft ook [allerlei apis](https://developers.wellcomecollection.org/) (En IIIF!)
 

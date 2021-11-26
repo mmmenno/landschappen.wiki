@@ -20,4 +20,4 @@ Plantplaatjes, ideetjes:
 
 - [Naturalis bronnen](https://docs.biodiversitydata.nl/en/latest/)
 - [Naturalis collecties](https://www.naturalis.nl/collecties-van-naturalis)
-
+- [KB Vogelen, index met naam+latijnse naam](https://www.kb.nl/themas/boekkunst-en-geillustreerde-boeken/nederlandsche-vogelen-van-nozeman-en-sepp/nederlandsche-vogelen-index)

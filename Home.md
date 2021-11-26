@@ -16,3 +16,7 @@ Plantplaatjes, ideetjes:
 
 - De [Wellcome Collection](https://wellcomecollection.org/images?query=plant) heeft ook [allerlei apis](https://developers.wellcomecollection.org/) (En IIIF!)
 
+## Databronnen
+
+- [Naturalis bronnen](https://docs.biodiversitydata.nl/en/latest/)
+

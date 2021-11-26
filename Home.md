@@ -19,4 +19,5 @@ Plantplaatjes, ideetjes:
 ## Databronnen
 
 - [Naturalis bronnen](https://docs.biodiversitydata.nl/en/latest/)
+- [Naturalis collecties](https://www.naturalis.nl/collecties-van-naturalis)
 

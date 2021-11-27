@@ -17,9 +17,12 @@ Linkjes:
 - Alle 250 afbeeldingen uit Nozeman en Sepp zijn opgenomen in [Wikimedia Commons!](https://commons.wikimedia.org/wiki/Category:Nederlandsche_vogelen_van_Nozeman_en_Sepp) Hoeven we ze niet meer uit te knippen ;-)
 Menno wat zei jij nou over de koppeling van Commons en wikidata? Hoe komt dat tot stand?
 
+- Buitenlandse specimen, planten en beestjes [Data portal Natural history muesum](https://data.nhm.ac.uk/search/brief-creative-lizard?view=gallery)
+
 ## Beestjes
 
-In [de commons category Iconographia_Zoologica](https://commons.wikimedia.org/wiki/Category:Iconographia_Zoologica) 7000 afbeeldingen van van alles, met wetenschappelijke namen (maar veelal nog niet als structured data).
+- In [de commons category Iconographia_Zoologica](https://commons.wikimedia.org/wiki/Category:Iconographia_Zoologica) 7000 afbeeldingen van van alles, met wetenschappelijke namen (maar veelal nog niet als structured data).
+- Vlinders e.a. insecten in Suriname in digitale versie van [Metamorphosis insectorum Surinamensium, Maria Sibylla Merian (1647-1717)](https://www.uu.nl/en/utrecht-university-library-special-collections/the-treasury/early-and-rare-prints-from-the-treasury/metamorphosis-by-merian)
 
 ## Databronnen
 
@@ -46,3 +49,8 @@ Het onleesbare urlencoded stukje leesbaar:
 ```
 Zie verdere api info [hier](https://docs.biodiversitydata.nl/en/latest/doc-spec-services/geo/#available-services)
 
+## Kaarten (met natuur)
+
+- ca 2200 gegeorefereerde kaarten vd UB Utrecht [kaartinterface](http://uu.georeferencer.com/api/v1/geosearch)
+- 100 watermanagement kaarten 1600-1825 heel NL [index met links](https://www.uu.nl/en/utrecht-university-library-special-collections/collections/digital-exhibitions-of-special-material/water-management-maps-1600-1825). Klik op een kaart en dan links in het menu op "georeferences" voor de gegeorefereerde kaart. er is tevens een andere weergave waar je verder in kunt zoomen, bv [deze](https://objects.library.uu.nl/reader/viewer.php?obj=1874-351096&pagenum=1&lan=en)
+- Zie ook andere veelal natuurkundige kaarten in het menu, bv: [thema-kaarten](https://www.uu.nl/en/utrecht-university-library-special-collections/collections/digital-exhibitions-of-special-material/100-thematic-maps)

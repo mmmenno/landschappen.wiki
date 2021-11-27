@@ -10,11 +10,12 @@ Linkjes:
 
   - Heule mooie platen als pdf: https://www.dbnl.org/titels/titel.php?id=oude015natu02
 
-
-
 - [1265 Botanie plaatjes UvA Bijzondere Collecties](https://www.uvaerfgoed.nl/beeldbank/nl/xsearch?metadata=botanie), zijn ook te vinden in een [triply sparql endpoint](https://lod.uba.uva.nl/UB-UVA)
 
 - De [Wellcome Collection](https://wellcomecollection.org/images?query=plant) heeft ook [allerlei apis](https://developers.wellcomecollection.org/) (En IIIF!)
+
+- Alle 250 afbeeldingen uit Nozeman en Sepp zijn opgenomen in [Wikimedia Commons!](https://commons.wikimedia.org/wiki/Category:Nederlandsche_vogelen_van_Nozeman_en_Sepp) Hoeven we ze niet meer uit te knippen ;-)
+Menno wat zei jij nou over de koppeling van Commons en wikidata? Hoe komt dat tot stand?
 
 ## Beestjes
 

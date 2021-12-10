@@ -19,6 +19,8 @@ Menno wat zei jij nou over de koppeling van Commons en wikidata? Hoe komt dat to
 
 - Buitenlandse specimen, planten en beestjes [Data portal Natural history muesum](https://data.nhm.ac.uk/search/brief-creative-lizard?view=gallery)
 
+- Via Biodiversity Heritage Library (BHL), 2 flickr collecties: [Ernst Mayr Library](https://www.flickr.com/photos/66257786@N03/albums) en [Biodiversity Heritage Library](https://www.flickr.com/photos/biodivlibrary/albums)
+
 ## Beestjes
 
 - In [de commons category Iconographia_Zoologica](https://commons.wikimedia.org/wiki/Category:Iconographia_Zoologica) 7000 afbeeldingen van van alles, met wetenschappelijke namen (maar veelal nog niet als structured data).
